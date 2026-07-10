@@ -40,4 +40,4 @@ Built an immersive conversational speech-to-speech AI interface for the Isaac Ne
 ### 🌐 Connect With Me
 * 💼 **LinkedIn:** [linkedin.com/in/ubaid-qureshi](www.linkedin.com/in/ubaid-qureshi-86890b420) 
 * ✉️ **Email:** muhammadubaidqureshi321@gmail.com
-* 🤖 **Hugging Face Hub:** [huggingface.co/UbaidQureshi-AI]([https://huggingface.co](https://ubaid-007-qureshi-ubaid-qureshi-portfolio.hf.space))
+* 🤖 **Hugging Face Hub:** [huggingface.co/UbaidQureshi-AI]([https://ubaid-007-qureshi-ubaid-qureshi-portfolio.hf.space])
